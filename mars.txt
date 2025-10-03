@@ -3,3 +3,4 @@ hello
 mars
 planet
 left the planetx
+hello friend
